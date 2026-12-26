@@ -1,0 +1,12 @@
+{
+  "name": "gully-swing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gully Swing: the phone is the bat, the TV is the ground.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
